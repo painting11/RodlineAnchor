@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "rodlineanchor",
+	"version": "${version}",
+	"name": "Rodline Anchor",
+	"description": "Fixes fishing line anchor rendering when switching hotbar slots.",
+	"authors": [
+		"painting"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/rodlineanchor/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.painting.RodlineAnchorMod"
+		],
+		"fabric-datagen": [
+			"com.painting.RodlineAnchorDataGenerator"
+		]
+	},
+	"mixins": [
+		"rodlineanchor.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
